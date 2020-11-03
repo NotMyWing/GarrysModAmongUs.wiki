@@ -1,0 +1,8 @@
+- [[Home]]
+- [[Mapping]]
+  - [[Meeting button]]
+  - [[Task buttons]]
+    - [[Visual tasks]]
+  - [[Sabotages]]
+  - [[Manifest file]]
+- [[Custom tasks]]
