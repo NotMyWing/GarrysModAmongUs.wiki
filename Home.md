@@ -8,4 +8,4 @@ Welcome to the Garry's Mod Among Us developer wiki! This is where you'll find do
     - [[Visual tasks]]
   - [[Sabotages]]
   - [[Manifest file]]
-- [[Task creation]]
+- [[Custom tasks]]
