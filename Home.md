@@ -3,8 +3,9 @@ Welcome to the Garry's Mod Among Us developer wiki! This is where you'll find do
 ## Quick links
 
 - [[Mapping]]
+  - [[Meeting button]]
   - [[Task buttons]]
     - [[Visual tasks]]
   - [[Sabotages]]
-  - [[The manifest file]]
+  - [[Manifest file]]
 - [[Task creation]]
