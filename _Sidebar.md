@@ -4,5 +4,6 @@
   - [[Meeting button]]
   - [[Task buttons]]
   - [[Sabotages]]
+    - [[Sabotage buttons]]
   - [[Cameras]]
 - [[Custom tasks]]

@@ -6,6 +6,7 @@ Creating a map for GMod Among Us is quite simple. However, you will want to be c
 - [[Meeting button]]
 - [[Task buttons]]
 - [[Sabotages]]
+  - [[Sabotage buttons]]
 - [[Cameras]]
 
 ## Useful resources
