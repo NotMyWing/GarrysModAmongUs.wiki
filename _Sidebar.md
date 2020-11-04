@@ -5,5 +5,6 @@
   - [[Task buttons]]
   - [[Sabotages]]
     - [[Sabotage buttons]]
+  - [[Vents]]
   - [[Cameras]]
 - [[Custom tasks]]
