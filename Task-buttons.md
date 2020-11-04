@@ -13,3 +13,7 @@ The internal (ie, non-localized) name of the area this button is in. Typically i
 ### Custom data (`customdata`)
 
 Any custom data the task needs to know about this button. For example, `fuelEngines`' fuel canister should have a custom data of `barrel`, the first engine button should have `pipe1`, and the second engine button should have `pipe2`.
+
+## External resources
+
+- [Among Us tasks](https://among-us.fandom.com/wiki/Tasks)
