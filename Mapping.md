@@ -2,11 +2,12 @@ Creating a map for GMod Among Us is quite simple. However, you will want to be c
 
 ## Quick links
 
+- [[Manifest file]]
 - [[Meeting button]]
 - [[Task buttons]]
   - [[Visual tasks]]
 - [[Sabotages]]
-- [[Manifest file]]
+- [[Cameras]]
 
 ## Useful resources
 
