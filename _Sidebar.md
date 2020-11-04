@@ -3,7 +3,6 @@
   - [[Manifest file]]
   - [[Meeting button]]
   - [[Task buttons]]
-    - [[Visual tasks]]
   - [[Sabotages]]
   - [[Cameras]]
 - [[Custom tasks]]
