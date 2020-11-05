@@ -3,6 +3,7 @@
   - [[Manifest file]]
   - [[Meeting button]]
   - [[Task buttons]]
+  - [[Map overview]]
   - [[Sabotages]]
     - [[Sabotage buttons]]
   - [[Vents]]
