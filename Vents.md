@@ -6,9 +6,7 @@ Vents provide a method for Imposters to move quickly and discreetly around the m
 
 The angle the player's camera should face when inside this vent.
 
-### ~~View point (viewpoint) `<vector>`~~
-
-**Unused.**
+### View point (viewpoint) `<vector>`
 
 Where to position the player's camera when inside this vent. Optional, defaults to slightly above the vent's position.
 
