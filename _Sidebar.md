@@ -4,7 +4,6 @@
   - [[Meeting button]]
   - [[Task buttons]]
   - [[Map overview]]
-    - [[Creating map overview]]
   - [[Sabotages]]
     - [[Sabotage buttons]]
   - [[Vents]]
