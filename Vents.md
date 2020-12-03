@@ -22,7 +22,7 @@ Represents a connection from a given vent to this vent.
 
 Represents a connection from this vent to a given vent. Use this to define the network of connections between vents.
 
-**Remember to create a link between vents for *both directions* of travel**, otherwise players will only be able to move one way. <sup>**Confirm:** Is this really how `Link` works?</sup>
+**Remember to create a link between vents for *both directions* of travel**, otherwise players will only be able to move one way.
 
 ## External resources
 
