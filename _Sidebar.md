@@ -8,4 +8,5 @@
     - [[Sabotage buttons]]
   - [[Vents]]
   - [[Cameras]]
+- [[Localization]]
 - [[Custom tasks]]

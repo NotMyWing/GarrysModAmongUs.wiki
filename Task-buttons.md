@@ -8,7 +8,7 @@ The internal name of the task this button activates. The task name to use is sim
 
 ### Area name (areaname) `<string>`
 
-The internal (ie, non-localized) name of the area this button is in. Typically in the form of `area.areaName`. See [the default language file](https://github.com/NotMyWing/GarrysModAmongUs/blob/master/moon/amongus/gamemode/lang/au_default.moon) for all included area names.
+The internal (ie, non-localized) name of the area this button is in. Typically in the form of `area.areaName`. See [the default language file](https://github.com/NotMyWing/GarrysModAmongUs/blob/master/moon/amongus/gamemode/lang/au_default.moon) for all included area names. See [[Localization]] for more details on localization strings.
 
 ### Custom data (customdata) `<string>`
 

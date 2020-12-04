@@ -2,6 +2,10 @@ Vents provide a method for Imposters to move quickly and discreetly around the m
 
 ## Keyvalues
 
+### Name (targetname) `<string>`
+
+The name of the vent. Should take the form of `vent.areaName`. See [the default language file](https://github.com/NotMyWing/GarrysModAmongUs/blob/master/moon/amongus/gamemode/lang/au_default.moon) for all included vent names. See [[Localization]] for more details on localization strings.
+
 ### View angle (viewangle) `<angle>`
 
 The angle the player's camera should face when inside this vent.
