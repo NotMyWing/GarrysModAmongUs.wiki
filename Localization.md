@@ -6,6 +6,11 @@ If all you need to do is reference existing localization strings, then in most c
 
 If you're adding translations to a custom task or other custom UI element, you will need to call `GAMEMODE.Lang.GetEntry` (see [`sh_lang.moon`](https://github.com/NotMyWing/GarrysModAmongUs/blob/master/moon/amongus/gamemode/sh_lang.moon)) to translate the internal localization key into a human-readable format based on the client's chosen language. You only need to pass in the localization key you wish to translate; the gamemode will automatically choose the appropriate language based on the user's preference, and fall back to English if a translation isn't available. If no English translation is available for the provided string, the string itself will be returned instead, helping you quickly spot keys which need translating.
 
+```lua
+print(GAMEMODE.Lang.GetEntry("area.cafeteria"))
+print(GAMEMODE.Lang.GetEntry("meeting.timer.begins")(1)) -- some localization entries are functions!
+```
+
  ## Adding new localization strings
 
 If your addon requires new localization strings to be added, then you will need to *at least* populate the English translation for those strings. To provide an English translation for your localization strings, you will need a reference to the localization table for English, which can be fetched with `GAMEMODE.Lang.Get`, as shown below:
